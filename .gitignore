@@ -4,6 +4,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
+.venv/
 venv/
 ENV/
 env/
@@ -19,19 +20,19 @@ env/
 *.swo
 .DS_Store
 
-# Testing
+# Testing & Logs
 htmlcov/
 .coverage
 .pytest_cache/
 *.log
 
-# Outputs
+# Generated Data & Analysis Outputs
+outputs/*.md
 outputs/*.json
+outputs/tradingagents_logs/
+outputs/memory/
 data/cache/*
 !data/cache/.gitkeep
 
-# Deployment
-*.tfstate
-*.tfstate.backup
-.terraform/
-
+# Nested Reference Clone
+refs/TradingAgents/
